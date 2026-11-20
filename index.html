@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#123b5d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<title>MG S9 Luxury Plug-in Hybrid – Consum și Costuri</title>
+<style>
+:root{--blue:#123b5d;--blue2:#1d638e;--bg:#f2f6f9;--card:#fff;--text:#172633;--muted:#647584;--line:#dce5eb;--green:#16794a;--red:#b33a3a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:linear-gradient(130deg,#f8fbfd,#e5eff6);color:var(--blue);padding:14px 17px 20px;text-align:center;border-bottom:1px solid var(--line)}
+header h1{font-size:23px;margin:4px 0 5px;color:var(--blue)}header p{margin:0;color:#48657b;font-size:14px}
+.car-art{display:block;width:min(100%,520px);height:auto;max-height:250px;object-fit:contain;margin:0 auto 2px;border-radius:14px}.brandline{font-size:13px;letter-spacing:2px;color:#47718e;font-weight:750}
+main{max-width:760px;margin:auto;padding:14px 13px 40px}
+.card{background:var(--card);border-radius:16px;padding:16px;margin:0 0 14px;box-shadow:0 3px 14px #17364b0d}
+h2{font-size:18px;margin:0 0 13px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+label{display:block;font-size:13px;color:var(--muted);margin-bottom:5px}
+input,select,button{font:inherit}input,select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:white;color:var(--text);min-height:46px}
+button{border:0;border-radius:11px;padding:12px 15px;background:var(--blue);color:white;font-weight:650;min-height:44px;cursor:pointer}
+button.secondary{background:#e8f0f5;color:var(--blue)}button.danger{background:#fff0f0;color:var(--red);padding:8px 10px;min-height:36px}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.actions button{flex:1}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:#f4f8fb;border-radius:12px;padding:13px}.stat small{display:block;color:var(--muted);font-size:12px}.stat strong{font-size:21px;display:block;margin-top:4px}
+.monthbar{display:flex;gap:9px;align-items:end}.monthbar>div{flex:1}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:10px 5px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:12px;font-weight:600}td:last-child,th:last-child{text-align:right}
+.empty{color:var(--muted);text-align:center;padding:18px 5px;font-size:14px}
+.note{font-size:12px;color:var(--muted);line-height:1.5;margin:9px 1px 0}
+.wide-stat{grid-column:1/-1;background:#e8f1f7}.report-only{display:none}
+@media print{body{background:#fff}header,main>section:not(#pdfReport),#toast{display:none!important}main{padding:0;max-width:none}#pdfReport{display:block!important;box-shadow:none;border:0;padding:0}#pdfReport table{font-size:12px}#pdfReport h2{margin-top:12px}}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#172633;color:white;padding:11px 16px;border-radius:10px;display:none;max-width:90%;z-index:5}
+@media(max-width:420px){.grid{grid-template-columns:1fr}.stat strong{font-size:19px}.card{padding:14px}}
+
+.media-card{background:linear-gradient(135deg,#102b43,#1d638e);color:#fff}.media-card h2{color:#fff}.media-card .note{color:#d6e5ef}.media-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}.media-actions a{display:block;text-align:center;text-decoration:none;background:#fff;color:#123b5d;padding:12px;border-radius:11px;font-weight:700}.radio-status{font-size:13px;color:#d6e5ef;margin-top:8px}.media-card audio{width:100%;margin-top:10px}.media-card input{margin:8px 0}.media-card button.light{background:#fff;color:#123b5d}
+@media(max-width:420px){.media-actions{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<img class="car-art" src="https://ireland.apollo.olxcdn.com/v1/files/m1re2ifnsj1v1-OTOMOTOPL/image%3Bs%3D644x461" alt="MG S9 argintiu, fotografie reală, vedere din față și lateral" loading="eager" referrerpolicy="no-referrer" onerror="this.onerror=null;this.alt='Fotografia MG S9 nu s-a putut încărca. Verifică conexiunea la internet.';this.style.minHeight='120px';this.style.objectFit='contain';"><div class="brandline">MG MOTOR</div><h1>MG S9 LUXURY PLUG-IN HYBRID</h1><p>Monitorizare consum, kilometraj și costuri</p></header>
+<main>
+<section class="card">
+<h2>Adaugă consumul unei zile</h2>
+<div class="grid">
+<div><label for="date">Data</label><input id="date" type="date"></div>
+<div><label for="kwh">Consum (kWh)</label><input id="kwh" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Ex.: 12.5"></div>
+<div><label for="price">Preț energie (lei/kWh)</label><input id="price" type="number" min="0" step="0.0001" inputmode="decimal" placeholder="Ex.: 1.3"></div>
+<div><label for="odometerDaily">Kilometraj zilnic (km)</label><input id="odometerDaily" type="number" min="0" step="1" inputmode="numeric" placeholder="Ex.: 125000"></div>
+<div><label for="memo">Observații (opțional)</label><input id="memo" type="text" maxlength="60" placeholder="Ex.: citire contor"></div>
+</div>
+<div class="actions"><button id="save">Salvează consumul</button><button class="secondary" id="clear">Golește</button></div>
+<p class="note">Poți introduce sau modifica o singură înregistrare pentru fiecare zi. Prețul salvat în ziua respectivă este folosit la calculul costului, chiar dacă tariful se schimbă ulterior.</p>
+</section>
+
+
+<section class="card media-card" id="mediaCard">
+<h2>🎧 Radio PRO FM – YouTube – Google Maps</h2>
+<p class="note">La deschiderea aplicației, playerul încearcă să pornească automat PRO FM. Dacă browserul sau sistemul mașinii blochează redarea automată cu sunet, apasă o singură dată pe „Pornește PRO FM”.</p>
+<audio id="profmAudio" controls preload="none" playsinline></audio>
+<div class="actions"><button class="light" id="radioPlay">▶ Pornește PRO FM</button><button class="secondary" id="radioStop">Oprește radio</button></div>
+<div id="radioStatus" class="radio-status" aria-live="polite">Pregătit pentru conectare la PRO FM.</div>
+<div class="media-actions" style="margin-top:12px">
+<a href="https://www.youtube.com/" target="_blank" rel="noopener">▶ Deschide YouTube</a>
+<a href="https://www.google.com/maps/" target="_blank" rel="noopener">📍 Deschide Google Maps</a>
+</div>
+<label for="youtubeSearch" style="color:#d6e5ef;margin-top:14px">Caută videoclip pe YouTube</label>
+<input id="youtubeSearch" type="search" placeholder="Ex.: MG S9 tutorial">
+<button class="light" id="youtubeGo" style="width:100%">Caută pe YouTube</button>
+<label for="mapSearch" style="color:#d6e5ef;margin-top:14px">Caută adresă în Google Maps</label>
+<input id="mapSearch" type="search" placeholder="Introdu destinația">
+<button class="light" id="mapGo" style="width:100%">Navighează cu Google Maps</button>
+<p class="note">Notă: redarea automată cu sunet este limitată de Chrome/Android și de sistemul multimedia al mașinii; aplicația nu poate ocoli această regulă impusă de browser.</p>
+</section>
+
+
+<section class="card" id="documentsCard">
+<h2>📅 Documente și date de expirare</h2>
+<p class="note">Completează datele și apasă Salvează. Aplicația îți afișează documentele expirate sau care expiră în următoarele 30 de zile, când deschizi aplicația.</p>
+<div class="grid">
+<div><label for="rovinietaDate">Rovinietă – data expirării</label><input id="rovinietaDate" type="date"></div>
+<div><label for="rcaDate">RCA – data expirării</label><input id="rcaDate" type="date"></div>
+<div><label for="itpDate">ITP – data expirării</label><input id="itpDate" type="date"></div>
+<div><label for="serviceDate">Următoarea revizie – data</label><input id="serviceDate" type="date"></div>
+<div><label for="serviceKm">Următoarea revizie – kilometraj</label><input id="serviceKm" type="number" min="0" placeholder="Ex. 30000"></div>
+<div><label for="documentsMemo">Observații</label><input id="documentsMemo" type="text" maxlength="200" placeholder="Poliță, service, detalii"></div>
+</div>
+<div class="actions"><button id="saveDocuments">Salvează datele documentelor</button><button class="secondary" id="clearDocuments">Golește câmpurile</button></div>
+<div id="documentAlerts" style="margin-top:12px"></div>
+</section>
+<section class="card" id="maintenanceCard">
+<h2>🔧 Întreținere / lucrări</h2>
+<div class="grid"><div><label for="maintDate">Data</label><input id="maintDate" type="date"></div><div><label for="maintKm">Kilometraj</label><input id="maintKm" type="number" min="0" placeholder="km"></div><div><label for="maintTitle">Lucrare / piesă</label><input id="maintTitle" type="text" placeholder="Ex. schimb ulei"></div><div><label for="maintCost">Cost (lei)</label><input id="maintCost" type="number" min="0" step="0.01" placeholder="Cost"></div></div>
+<label for="maintNotes" style="margin-top:10px">Observații</label><input id="maintNotes" type="text" maxlength="200" placeholder="Service, piese, detalii">
+<div class="actions"><button id="saveMaint">Salvează întreținerea</button></div><div id="maintenanceList"></div>
+</section>
+<section class="card" id="accidentCard">
+<h2>🚘 Daune / accidente</h2>
+<div class="grid"><div><label for="accDate">Data evenimentului</label><input id="accDate" type="date"></div><div><label for="accCost">Cost estimat/real (lei)</label><input id="accCost" type="number" min="0" step="0.01" placeholder="Cost"></div><div><label for="accTitle">Tip / loc</label><input id="accTitle" type="text" placeholder="Ex. zgârietură portieră"></div><div><label for="accFile">Fotografie (opțional)</label><input id="accFile" type="file" accept="image/*"></div></div>
+<label for="accNotes" style="margin-top:10px">Descriere și observații</label><input id="accNotes" type="text" maxlength="300" placeholder="Detalii accident / reparație">
+<div class="actions"><button id="saveAcc">Salvează evenimentul</button></div><div id="accidentList"></div>
+</section>
+
+<section class="card">
+<h2>Rezumat lunar</h2>
+<div class="monthbar"><div><label for="month">Alege luna</label><input id="month" type="month"></div></div>
+<div class="stats" style="margin-top:12px">
+<div class="stat"><small>Consum total</small><strong id="totalKwh">0 kWh</strong></div>
+<div class="stat"><small>Cost total</small><strong id="totalLei">0,00 lei</strong></div>
+<div class="stat"><small>Zile înregistrate</small><strong id="days">0</strong></div>
+<div class="stat"><small>Preț mediu</small><strong id="average">0,000 lei/kWh</strong></div>
+<div class="stat"><small>Distanță parcursă în lună</small><strong id="monthKm">— km</strong></div>
+<div class="stat"><small>Consum electric mediu</small><strong id="electricAverage">— kWh/100 km</strong></div>
+</div>
+</section>
+
+<section class="card">
+<h2>Înregistrările lunii</h2>
+<div id="records"></div>
+</section>
+
+<section class="card">
+<h2>⛽ Combustibil – adaugă alimentarea</h2>
+<div class="grid">
+<div><label for="fuelDate">Data alimentării</label><input id="fuelDate" type="date"></div>
+<div><label for="fuelType">Tip combustibil</label><select id="fuelType"><option value="Benzină">Benzină</option><option value="Motorină">Motorină</option><option value="GPL">GPL</option><option value="Hibrid / altul">Hibrid / altul</option></select></div>
+<div><label for="liters">Cantitate (litri)</label><input id="liters" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Ex.: 45"></div>
+<div><label for="fuelPrice">Preț (lei/litru)</label><input id="fuelPrice" type="number" min="0" step="0.001" inputmode="decimal" placeholder="Ex.: 7.25"></div>
+<div><label for="odometer">Kilometraj (opțional)</label><input id="odometer" type="number" min="0" step="1" inputmode="numeric" placeholder="Ex.: 125000"></div>
+<div><label for="fuelMemo">Observații (opțional)</label><input id="fuelMemo" type="text" maxlength="60" placeholder="Ex.: plin"></div>
+</div>
+<div class="actions"><button id="saveFuel">Salvează alimentarea</button><button class="secondary" id="clearFuel">Golește</button></div>
+<p class="note">Costul alimentării se calculează automat. Dacă introduci kilometrajul la alimentări consecutive, aplicația estimează consumul în l/100 km. Pentru un calcul corect, notează kilometrajul și cantitatea alimentată consecvent, ideal la fiecare plin.</p>
+</section>
+
+<section class="card">
+<h2>Rezumat combustibil – luna selectată</h2>
+<div class="stats">
+<div class="stat"><small>Total alimentat</small><strong id="fuelLitersTotal">0 l</strong></div>
+<div class="stat"><small>Cost total</small><strong id="fuelLeiTotal">0,00 lei</strong></div>
+<div class="stat"><small>Alimentări</small><strong id="fuelCount">0</strong></div>
+<div class="stat"><small>Consum estimat</small><strong id="fuelAverage">—</strong></div>
+</div>
+</section>
+
+<section class="card">
+<h2>Grafic lunar comparativ</h2>
+<p class="note">Compară costul curentului cu cel al combustibilului, lună de lună. Graficul se actualizează automat când salvezi sau modifici datele.</p>
+<div style="display:flex;gap:16px;flex-wrap:wrap;font-size:13px;margin:10px 0">
+<span><span style="display:inline-block;width:11px;height:11px;border-radius:3px;background:#2476b8;margin-right:5px"></span>Curent</span>
+<span><span style="display:inline-block;width:11px;height:11px;border-radius:3px;background:#e39a35;margin-right:5px"></span>Combustibil</span>
+</div>
+<canvas id="monthlyChart" width="720" height="310" style="display:block;width:100%;height:auto;max-height:360px"></canvas>
+<div id="chartEmpty" class="empty" style="display:none">Introdu consum sau alimentări pentru a vedea comparația.</div>
+</section>
+
+<section class="card">
+<h2>Alimentările lunii</h2>
+<div id="fuelRecords"></div>
+</section>
+
+<section class="card">
+<h2>Centralizator lunar – curent și benzină</h2>
+<div id="history"></div>
+<p class="note">Perioada de evidență: 17.11.2026 – 30.11.2027. Pentru fiecare lună apar două rânduri: unul pentru curent și unul pentru combustibil.</p>
+<div class="actions"><button class="secondary" id="export">Descarcă backup</button><button class="secondary" id="csv">Exportă curent CSV</button><button class="secondary" id="fuelCsv">Exportă combustibil CSV</button><button class="secondary" id="importBackup">Importă backup</button><input id="backupFile" type="file" accept="application/json,.json" hidden><button id="pdf">Raport lunar PDF</button></div>
+<p class="note">Datele sunt păstrate pe telefon, în acest browser. Pentru a nu le pierde când schimbi telefonul sau ștergi datele browserului, descarcă periodic backupul și păstrează-l.</p>
+</section>
+<section class="card report-only" id="pdfReport"><h1>MG S9 LUXURY PLUG-IN HYBRID</h1><h2 id="pdfHeading">Raport lunar</h2><div id="pdfContent"></div><p class="note">Raport generat din înregistrările salvate în aplicație.</p></section>
+</main>
+<div id="toast"></div>
+<script>
+(()=>{
+const KEY='energie_zilnic_v1';
+const $=id=>document.getElementById(id);
+let data={};
+try{data=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){data={}}
+const FKEY='combustibil_zilnic_v1';
+let fuelData={};
+const DOC_KEY='mgs9_documents_maintenance_accidents_v1';
+let extraData={documents:{},maintenance:[],accidents:[]};
+try{extraData=Object.assign(extraData,JSON.parse(localStorage.getItem(DOC_KEY)||'{}'));extraData.documents=extraData.documents||{};extraData.maintenance=extraData.maintenance||[];extraData.accidents=extraData.accidents||[]}catch(e){}
+try{fuelData=JSON.parse(localStorage.getItem(FKEY)||'{}')}catch(e){fuelData={}}
+const today=new Date(), pad=n=>String(n).padStart(2,'0');
+const PERIOD_START='2020-01-01', PERIOD_END='2099-12-31';
+const dateStr=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+$('date').min=PERIOD_START;$('date').max=PERIOD_END;
+$('fuelDate').min=PERIOD_START;$('fuelDate').max=PERIOD_END;
+const initialDate=dateStr(today)<PERIOD_START?PERIOD_START:(dateStr(today)>PERIOD_END?PERIOD_END:dateStr(today));
+$('date').value=initialDate;$('month').value=initialDate.slice(0,7);$('fuelDate').value=initialDate;
+$('month').min='2020-01';$('month').max='2099-12';
+const saveData=()=>localStorage.setItem(KEY,JSON.stringify(data));
+const money=n=>Number(n||0).toLocaleString('ro-RO',{minimumFractionDigits:2,maximumFractionDigits:2});
+const num=n=>Number(n||0).toLocaleString('ro-RO',{maximumFractionDigits:2});
+const toast=s=>{ $('toast').textContent=s;$('toast').style.display='block';setTimeout(()=>$('toast').style.display='none',2300)};
+function clearForm(){ $('kwh').value='';$('memo').value='';$('odometerDaily').value='';$('date').value=initialDate; }
+function add(){
+ const d=$('date').value,k=Number($('kwh').value),p=Number($('price').value);
+ if(!d||d<PERIOD_START||d>PERIOD_END){toast('Data trebuie să fie între 01.01.2020 și 31.12.2099.');return}
+ if($('kwh').value===''||!Number.isFinite(k)||k<0){toast('Introdu un consum valid în kWh.');return}
+ if($('price').value===''||!Number.isFinite(p)||p<0){toast('Introdu prețul energiei în lei/kWh.');return}
+ const odo=$('odometerDaily').value===''?null:Number($('odometerDaily').value);
+ if(odo!==null&&(!Number.isFinite(odo)||odo<0)){toast('Kilometrajul nu este valid.');return}
+ data[d]={kwh:k,price:p,memo:$('memo').value.trim(),odometer:odo};
+ saveData();$('month').value=d.slice(0,7);render();clearForm();toast('Consumul a fost salvat.');
+}
+function monthEntries(m){return Object.keys(data).filter(d=>d.startsWith(m)).sort().map(d=>({date:d,...data[d]}))}
+function drawMonthlyChart(){
+ const canvas=$('monthlyChart'),ctx=canvas.getContext('2d');
+ const months=[];let cur=new Date(today.getFullYear()-1,0,1),last=new Date(today.getFullYear()+2,11,1);
+ while(cur<=last){const mm=`${cur.getFullYear()}-${pad(cur.getMonth()+1)}`;months.push(mm);cur=new Date(cur.getFullYear(),cur.getMonth()+1,1)}
+ const electricity=months.map(mm=>monthEntries(mm).reduce((s,x)=>s+x.kwh*x.price,0));
+ const fuel=months.map(mm=>fuelMonthEntries(mm).reduce((s,x)=>s+x.liters*x.price,0));
+ const hasData=electricity.some(v=>v>0)||fuel.some(v=>v>0);
+ $('chartEmpty').style.display=hasData?'none':'block';canvas.style.display=hasData?'block':'none';
+ if(!hasData)return;
+ const W=720,H=310,dpr=window.devicePixelRatio||1;
+ canvas.width=W*dpr;canvas.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+ ctx.clearRect(0,0,W,H);
+ const left=48,right=12,top=18,bottom=62,plotW=W-left-right,plotH=H-top-bottom;
+ const maxVal=Math.max(10,...electricity,...fuel),step=Math.pow(10,Math.floor(Math.log10(maxVal)));
+ const niceMax=Math.ceil(maxVal/step)*step,gridStep=niceMax/4;
+ ctx.font='11px system-ui';ctx.textAlign='right';ctx.textBaseline='middle';
+ for(let i=0;i<=4;i++){const val=i*gridStep,y=top+plotH-(val/niceMax)*plotH;ctx.strokeStyle='#e2e9ee';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(left,y);ctx.lineTo(W-right,y);ctx.stroke();ctx.fillStyle='#647584';ctx.fillText(Math.round(val).toLocaleString('ro-RO'),left-7,y)}
+ const groupW=plotW/months.length,barW=Math.min(12,groupW*0.28);
+ months.forEach((mm,i)=>{
+  const cx=left+groupW*(i+.5),h1=electricity[i]/niceMax*plotH,h2=fuel[i]/niceMax*plotH;
+  ctx.fillStyle='#2476b8';ctx.fillRect(cx-barW-1,top+plotH-h1,barW,h1);
+  ctx.fillStyle='#e39a35';ctx.fillRect(cx+1,top+plotH-h2,barW,h2);
+  const [y,m]=mm.split('-');const label=['ian','feb','mar','apr','mai','iun','iul','aug','sep','oct','noi','dec'][Number(m)-1]+' '+y.slice(2);
+  ctx.save();ctx.translate(cx,top+plotH+15);ctx.rotate(-Math.PI/4);ctx.textAlign='right';ctx.textBaseline='middle';ctx.fillStyle='#647584';ctx.font='10px system-ui';ctx.fillText(label,0,0);ctx.restore();
+ });
+ ctx.fillStyle='#172633';ctx.font='11px system-ui';ctx.textAlign='left';ctx.fillText('Cost (lei)',left,10);
+}
+function render(){
+ const m=$('month').value||dateStr(today).slice(0,7), entries=monthEntries(m);
+ const k=entries.reduce((s,x)=>s+x.kwh,0), lei=entries.reduce((s,x)=>s+x.kwh*x.price,0);
+ $('totalKwh').textContent=num(k)+' kWh';$('totalLei').textContent=money(lei)+' lei';$('days').textContent=entries.length;
+ $('average').textContent=(k? (lei/k).toLocaleString('ro-RO',{minimumFractionDigits:3,maximumFractionDigits:3}):'0,000')+' lei/kWh';
+ const monthOdo=Object.keys(data).filter(d=>d.startsWith(m)&&data[d].odometer!==null&&data[d].odometer!==undefined).sort();
+ const km=monthOdo.length>1?Math.max(0,Number(data[monthOdo[monthOdo.length-1]].odometer)-Number(data[monthOdo[0]].odometer)):0;
+ $('monthKm').textContent=km>0?num(km)+' km':'— km';
+ $('electricAverage').textContent=km>0?(k/km*100).toLocaleString('ro-RO',{minimumFractionDigits:2,maximumFractionDigits:2})+' kWh/100 km':'— kWh/100 km';
+ if(!entries.length){$('records').innerHTML='<div class="empty">Nu ai introdus încă un consum pentru această lună.</div>'}
+ else{
+ let rows=entries.map(x=>`<tr><td>${x.date.split('-').reverse().join('.')}<br><small>${x.odometer==null?'—':num(x.odometer)+' km'}</small></td><td>${num(x.kwh)} kWh</td><td>${money(x.kwh*x.price)} lei</td><td><button class="danger" data-edit="${x.date}">Editează</button> <button class="danger" data-delete="${x.date}">Șterge</button></td></tr>`).join('');
+ $('records').innerHTML=`<div style="overflow-x:auto"><table><thead><tr><th>Data / km</th><th>Consum</th><th>Cost</th><th>Acțiuni</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+ }
+ const months=[];let cursor=new Date(today.getFullYear()-1,0,1),last=new Date(today.getFullYear()+2,11,1);
+ while(cursor<=last){months.push(`${cursor.getFullYear()}-${pad(cursor.getMonth()+1)}`);cursor=new Date(cursor.getFullYear(),cursor.getMonth()+1,1)}
+ const summaryRows=months.map(mm=>{
+   const a=monthEntries(mm),kk=a.reduce((s,x)=>s+x.kwh,0),ll=a.reduce((s,x)=>s+x.kwh*x.price,0);
+   const f=fuelMonthEntries(mm),lit=f.reduce((s,x)=>s+x.liters,0),fl=f.reduce((s,x)=>s+x.liters*x.price,0);
+   return `<tr><td rowspan="2">${mm}</td><td>Curent</td><td>${num(kk)} kWh</td><td>${money(ll)} lei</td></tr><tr><td>Benzină / combustibil</td><td>${num(lit)} l</td><td>${money(fl)} lei</td></tr>`;
+ }).join('');
+ $('history').innerHTML='<div style="overflow-x:auto"><table><thead><tr><th>Luna</th><th>Tip</th><th>Cantitate</th><th>Cost total</th></tr></thead><tbody>'+summaryRows+'</tbody></table></div>';
+ drawMonthlyChart();
+}
+$('save').addEventListener('click',add);$('clear').addEventListener('click',clearForm);$('month').addEventListener('change',()=>{render();renderFuel()});
+$('records').addEventListener('click',e=>{let del=e.target.dataset.delete;if(del){if(confirm('Ștergi înregistrarea de curent din '+del+'?')){delete data[del];saveData();render();toast('Înregistrarea a fost ștearsă.')}return}let d=e.target.dataset.edit;if(!d)return;let x=data[d];$('date').value=d;$('kwh').value=x.kwh;$('price').value=x.price;$('memo').value=x.memo||'';$('odometerDaily').value=x.odometer??'';window.scrollTo({top:0,behavior:'smooth'});});
+$('export').addEventListener('click',()=>{let blob=new Blob([JSON.stringify({electricity:data,fuel:fuelData,extra:extraData},null,2)],{type:'application/json'});download(blob,'backup-consum-energie.json')});
+$('importBackup').addEventListener('click',()=>$('backupFile').click());
+$('backupFile').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{const obj=JSON.parse(await file.text());if(!obj||typeof obj!=='object'||!obj.electricity||!obj.fuel)throw new Error('format');if(!confirm('Importul va înlocui datele existente în această aplicație. Continui?'))return;data=obj.electricity;fuelData=obj.fuel;extraData=obj.extra||{documents:{},maintenance:[],accidents:[]};saveData();localStorage.setItem(FKEY,JSON.stringify(fuelData));localStorage.setItem(DOC_KEY,JSON.stringify(extraData));render();renderFuel();renderExtra();toast('Backup importat cu succes.')}catch(err){alert('Fișierul nu este un backup compatibil.')}finally{e.target.value=''}});
+$('fuelCsv').addEventListener('click',()=>{let lines=['Data,Combustibil,Litri,Pret_lei_litru,Cost_lei,Kilometraj,Observatii'];Object.keys(fuelData).sort().forEach(d=>{let x=fuelData[d];lines.push([d,x.type,x.liters,x.price,(x.liters*x.price).toFixed(2),x.odometer??'', '"'+(x.memo||'').replaceAll('"','""')+'"'].join(','))});download(new Blob(['\\ufeff'+lines.join('\\n')],{type:'text/csv;charset=utf-8'}),'alimentari-combustibil.csv')});
+$('csv').addEventListener('click',()=>{let lines=['Data,Consum_kWh,Pret_lei_kWh,Cost_lei,Observatii'];Object.keys(data).sort().forEach(d=>{let x=data[d];lines.push([d,x.kwh,x.price,(x.kwh*x.price).toFixed(2),'"'+(x.memo||'').replaceAll('"','""')+'"'].join(','))});download(new Blob(['\ufeff'+lines.join('\n')],{type:'text/csv;charset=utf-8'}),'consum-energie.csv')});
+function download(blob,name){let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+function clearFuelForm(){ $('fuelDate').value=initialDate;$('liters').value='';$('fuelPrice').value='';$('odometer').value='';$('fuelMemo').value=''; }
+function saveFuel(){
+ const d=$('fuelDate').value,l=Number($('liters').value),p=Number($('fuelPrice').value),odo=$('odometer').value===''?null:Number($('odometer').value);
+ if(!d||d<PERIOD_START||d>PERIOD_END){toast('Data trebuie să fie între 01.01.2020 și 31.12.2099.');return}
+ if($('liters').value===''||!Number.isFinite(l)||l<=0){toast('Introdu o cantitate validă în litri.');return}
+ if($('fuelPrice').value===''||!Number.isFinite(p)||p<0){toast('Introdu un preț valid în lei/litru.');return}
+ if(odo!==null&&(!Number.isFinite(odo)||odo<0)){toast('Kilometrajul nu este valid.');return}
+ fuelData[d]={liters:l,price:p,type:$('fuelType').value,odometer:odo,memo:$('fuelMemo').value.trim()};
+ localStorage.setItem(FKEY,JSON.stringify(fuelData));$('month').value=d.slice(0,7);renderFuel();render();clearFuelForm();toast('Alimentarea a fost salvată.');
+}
+function fuelMonthEntries(m){return Object.keys(fuelData).filter(d=>d.startsWith(m)).sort().map(d=>({date:d,...fuelData[d]}))}
+function renderFuel(){
+ const m=$('month').value||dateStr(today).slice(0,7), entries=fuelMonthEntries(m);
+ const liters=entries.reduce((a,x)=>a+x.liters,0),cost=entries.reduce((a,x)=>a+x.liters*x.price,0);
+ $('fuelLitersTotal').textContent=num(liters)+' l';$('fuelLeiTotal').textContent=money(cost)+' lei';$('fuelCount').textContent=entries.length;
+ // Estimate distance and fuel economy only between consecutive entries with odometer readings.
+ const all=Object.keys(fuelData).sort().map(d=>({date:d,...fuelData[d]}));
+ let used=0,km=0;
+ for(let i=1;i<all.length;i++){
+   const prev=all[i-1],cur=all[i];
+   if(cur.date.startsWith(m)&&prev.odometer!==null&&cur.odometer!==null&&cur.odometer>prev.odometer){
+     km+=cur.odometer-prev.odometer;used+=cur.liters;
+   }
+ }
+ $('fuelAverage').textContent=km>0?(used/km*100).toLocaleString('ro-RO',{minimumFractionDigits:1,maximumFractionDigits:1})+' l/100 km':'—';
+ if(!entries.length){$('fuelRecords').innerHTML='<div class="empty">Nu ai înregistrat alimentări în această lună.</div>';return}
+ const rows=entries.map(x=>`<tr><td>${x.date.split('-').reverse().join('.')}<br><small>${x.type||''}</small></td><td>${num(x.liters)} l</td><td>${money(x.liters*x.price)} lei</td><td>${x.odometer===null?'—':num(x.odometer)+' km'}</td><td><button class="danger" data-fueledit="${x.date}">Editează</button> <button class="danger" data-fueldelete="${x.date}">Șterge</button></td></tr>`).join('');
+ $('fuelRecords').innerHTML=`<div style="overflow-x:auto"><table><thead><tr><th>Data / tip</th><th>Litri</th><th>Cost</th><th>Km</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+$('saveFuel').addEventListener('click',saveFuel);$('clearFuel').addEventListener('click',clearFuelForm);
+$('fuelRecords').addEventListener('click',e=>{const del=e.target.dataset.fueldelete;if(del){if(confirm('Ștergi alimentarea din '+del+'?')){delete fuelData[del];localStorage.setItem(FKEY,JSON.stringify(fuelData));renderFuel();render();toast('Alimentarea a fost ștearsă.')}return}const d=e.target.dataset.fueledit;if(!d)return;const x=fuelData[d];$('fuelDate').value=d;$('liters').value=x.liters;$('fuelPrice').value=x.price;$('fuelType').value=x.type||'Benzină';$('odometer').value=x.odometer??'';$('fuelMemo').value=x.memo||'';window.scrollTo({top:0,behavior:'smooth'});});
+
+$('pdf').addEventListener('click',()=>{
+ const m=$('month').value||dateStr(today).slice(0,7), e=monthEntries(m), f=fuelMonthEntries(m);
+ const electricKwh=e.reduce((a,x)=>a+x.kwh,0), electricCost=e.reduce((a,x)=>a+x.kwh*x.price,0), liters=f.reduce((a,x)=>a+x.liters,0), fuelCost=f.reduce((a,x)=>a+x.liters*x.price,0);
+ const odos=Object.keys(data).filter(d=>d.startsWith(m)&&data[d].odometer!==null&&data[d].odometer!==undefined).sort();
+ const distance=odos.length>1?Math.max(0,Number(data[odos[odos.length-1]].odometer)-Number(data[odos[0]].odometer)):0;
+ $('pdfHeading').textContent='Raport lunar – '+m;
+ $('pdfContent').innerHTML=`<p><b>Distanță parcursă:</b> ${distance?num(distance)+' km':'Date insuficiente'}</p><table><thead><tr><th>Indicator</th><th>Valoare</th></tr></thead><tbody><tr><td>Energie electrică</td><td>${num(electricKwh)} kWh</td></tr><tr><td>Cost energie</td><td>${money(electricCost)} lei</td></tr><tr><td>Consum electric mediu</td><td>${distance?(electricKwh/distance*100).toFixed(2)+' kWh/100 km':'—'}</td></tr><tr><td>Combustibil alimentat</td><td>${num(liters)} l</td></tr><tr><td>Cost combustibil</td><td>${money(fuelCost)} lei</td></tr><tr><td>Consum benzină estimat</td><td>${$('fuelAverage').textContent}</td></tr><tr><td><b>Cost total</b></td><td><b>${money(electricCost+fuelCost)} lei</b></td></tr></tbody></table><h3>Înregistrări energie</h3><table><thead><tr><th>Data</th><th>kWh</th><th>Cost</th><th>Kilometraj</th></tr></thead><tbody>${e.map(x=>`<tr><td>${x.date}</td><td>${num(x.kwh)}</td><td>${money(x.kwh*x.price)} lei</td><td>${x.odometer==null?'—':num(x.odometer)+' km'}</td></tr>`).join('')}</tbody></table><h3>Alimentări combustibil</h3><table><thead><tr><th>Data</th><th>Litri</th><th>Cost</th><th>Kilometraj</th></tr></thead><tbody>${f.map(x=>`<tr><td>${x.date}</td><td>${num(x.liters)}</td><td>${money(x.liters*x.price)} lei</td><td>${x.odometer==null?'—':num(x.odometer)+' km'}</td></tr>`).join('')}</tbody></table>`;
+ window.print();
+});
+// Nu șterge automat înregistrările: istoricul rămâne salvat local.
+$('maintDate').value=dateStr(today);$('accDate').value=dateStr(today);saveData();render();renderFuel();renderExtra();
+
+function saveExtra(){localStorage.setItem(DOC_KEY,JSON.stringify(extraData));renderExtra()}
+function formatDateRo(d){return d?d.split('-').reverse().join('.'): '—'}
+function expiryStatus(d,label){if(!d)return `<div class="note">${label}: nu ai introdus data expirării.</div>`;const now=new Date();now.setHours(0,0,0,0);const dt=new Date(d+'T00:00:00');const days=Math.ceil((dt-now)/86400000);let msg=days<0?`<b style="color:#b33a3a">EXPIRATĂ de ${Math.abs(days)} zile</b>`:days===0?`<b style="color:#b33a3a">EXPIRĂ ASTĂZI</b>`:days<=30?`<b style="color:#b36a00">Expiră în ${days} zile</b>`:`<span style="color:#16794a">Valabilă încă ${days} zile</span>`;return `<div class="stat" style="margin:6px 0"><small>${label} · ${formatDateRo(d)}</small>${msg}</div>`}
+function renderExtra(){
+ const doc=extraData.documents||{};['rovinietaDate','rcaDate','itpDate','serviceDate'].forEach(id=>{if($(id))$(id).value=doc[id]||''});$('serviceKm').value=doc.serviceKm||'';$('documentsMemo').value=doc.memo||'';
+ $('documentAlerts').innerHTML=[expiryStatus(doc.rovinietaDate,'Rovinietă'),expiryStatus(doc.rcaDate,'RCA'),expiryStatus(doc.itpDate,'ITP'),expiryStatus(doc.serviceDate,'Revizie')].join('');
+ const ml=extraData.maintenance||[];$('maintenanceList').innerHTML=ml.length?'<h3>Istoric</h3><div style="overflow-x:auto"><table><thead><tr><th>Data</th><th>Lucrare</th><th>Km</th><th>Cost</th><th>Observații</th><th></th></tr></thead><tbody>'+ml.map((x,i)=>`<tr><td>${formatDateRo(x.date)}</td><td>${escapeHtml(x.title)}</td><td>${x.km||'—'}</td><td>${money(x.cost||0)} lei</td><td>${escapeHtml(x.notes||'')}</td><td><button class="danger" data-maintdel="${i}">Șterge</button></td></tr>`).join('')+'</tbody></table></div>':'<div class="empty">Nu ai înregistrat lucrări de întreținere.</div>';
+ const al=extraData.accidents||[];$('accidentList').innerHTML=al.length?'<h3>Istoric daune</h3><div style="overflow-x:auto"><table><thead><tr><th>Data</th><th>Eveniment</th><th>Cost</th><th>Descriere</th><th>Foto</th><th></th></tr></thead><tbody>'+al.map((x,i)=>`<tr><td>${formatDateRo(x.date)}</td><td>${escapeHtml(x.title)}</td><td>${money(x.cost||0)} lei</td><td>${escapeHtml(x.notes||'')}</td><td>${x.photo?`<a href="${x.photo}" target="_blank">Vezi</a>`:'—'}</td><td><button class="danger" data-accdel="${i}">Șterge</button></td></tr>`).join('')+'</tbody></table></div>':'<div class="empty">Nu ai înregistrat daune sau accidente.</div>';
+}
+function escapeHtml(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+$('saveDocuments').addEventListener('click',()=>{extraData.documents={rovinietaDate:$('rovinietaDate').value,rcaDate:$('rcaDate').value,itpDate:$('itpDate').value,serviceDate:$('serviceDate').value,serviceKm:$('serviceKm').value,memo:$('documentsMemo').value.trim()};saveExtra();toast('Datele documentelor au fost salvate.')});
+$('clearDocuments').addEventListener('click',()=>{['rovinietaDate','rcaDate','itpDate','serviceDate','serviceKm','documentsMemo'].forEach(id=>$(id).value='')});
+$('saveMaint').addEventListener('click',()=>{const date=$('maintDate').value,title=$('maintTitle').value.trim();if(!date||!title){toast('Introdu data și lucrarea.');return}extraData.maintenance.unshift({date,km:$('maintKm').value,title,cost:Number($('maintCost').value||0),notes:$('maintNotes').value.trim()});['maintDate','maintKm','maintTitle','maintCost','maintNotes'].forEach(id=>$(id).value='');saveExtra();toast('Întreținerea a fost salvată.')});
+$('maintenanceList').addEventListener('click',e=>{const i=e.target.dataset.maintdel;if(i!==undefined){extraData.maintenance.splice(Number(i),1);saveExtra()}});
+$('saveAcc').addEventListener('click',async()=>{const date=$('accDate').value,title=$('accTitle').value.trim();if(!date||!title){toast('Introdu data și tipul evenimentului.');return}let photo='';const f=$('accFile').files[0];if(f){if(f.size>1200000){toast('Fotografia este prea mare (max. 1,2 MB).');return}photo=await new Promise(resolve=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=()=>resolve('');reader.readAsDataURL(f)})}extraData.accidents.unshift({date,title,cost:Number($('accCost').value||0),notes:$('accNotes').value.trim(),photo});['accDate','accCost','accTitle','accFile','accNotes'].forEach(id=>$(id).value='');saveExtra();toast('Evenimentul a fost salvat.')});
+$('accidentList').addEventListener('click',e=>{const i=e.target.dataset.accdel;if(i!==undefined){extraData.accidents.splice(Number(i),1);saveExtra()}});
+
+})();
+</script>
+
+<script>
+(()=>{
+ const audio=document.getElementById('profmAudio');
+ const status=document.getElementById('radioStatus');
+ const stream='https://edge126.rcs-rds.ro/profm/profm.mp3';
+ audio.src=stream;
+ const play=async()=>{try{await audio.play();status.textContent='PRO FM redă în direct.';}catch(e){status.textContent='Redarea automată a fost blocată de browser. Apasă „Pornește PRO FM” pentru a începe.';}};
+ document.getElementById('radioPlay').addEventListener('click',play);
+ document.getElementById('radioStop').addEventListener('click',()=>{audio.pause();audio.currentTime=0;status.textContent='Radio oprit.';});
+ document.getElementById('youtubeGo').addEventListener('click',()=>{const q=document.getElementById('youtubeSearch').value.trim();if(q)window.open('https://www.youtube.com/results?search_query='+encodeURIComponent(q),'_blank','noopener');});
+ document.getElementById('mapGo').addEventListener('click',()=>{const q=document.getElementById('mapSearch').value.trim();if(q)window.open('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q),'_blank','noopener');});
+ // Best-effort autoplay when the app is opened or restored. Browsers may require a user gesture.
+ window.addEventListener('pageshow',()=>{if(audio.paused)play();});
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&audio.paused)play();});
+})();
+</script>
+
+</body></html>

@@ -1,0 +1,9 @@
+{
+  "name": "MG S9 Luxury – Aplicație auto",
+  "short_name": "MG S9",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f2f6f9",
+  "theme_color": "#123b5d",
+  "description": "Jurnal MG S9: consum, costuri, documente, întreținere, daune, radio, YouTube și Maps."
+}
